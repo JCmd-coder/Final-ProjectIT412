@@ -79,7 +79,7 @@ app.get('/', (req, res) => {
         <p class="meta"><strong>Student:</strong> Johncedrick D. Macatangay</p>
         <p class="meta"><strong>Section:</strong> BSIT BA-4101</p>
 
-        <blockquote>“Success is not final; failure is not fatal.”</blockquote>
+        <blockquote>“If you spend too much time thinking about a thing, you’ll never get it done.”</blockquote>
 
         <footer>Final Project — Part 1 Deployment</footer>
       </div>
